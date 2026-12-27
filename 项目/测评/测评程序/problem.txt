@@ -1,0 +1,27 @@
+1
+500 
+D:\Dev-C++\测评\HW\HW.exe
+D:\Dev-C++\测评\HW\HW.out
+D:\Dev-C++\测评\HW\HW.in
+Hello,World!
+2
+输出"Hello,world!"
+提示:"Hello,World!"中间没空格。
+无
+Hello,World!
+1
+
+500
+D:\Dev-C++\测评\AaddB\AaddB.exe
+D:\Dev-C++\测评\AaddB\AaddB.out
+D:\Dev-C++\测评\AaddB\AaddB.in
+A+B
+1
+输出A+B的结果
+1 2
+3
+2
+3 4
+7
+5 6
+11
